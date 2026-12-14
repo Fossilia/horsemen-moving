@@ -1342,3 +1342,12 @@ ul {
     gap: 8px;
   }
 }
+
+/* SOCIAL ICONS */
+.topbar__social, .social-row { display: flex; align-items: center; gap: 12px; }
+.social-link { display: inline-flex; align-items: center; justify-content: center; color: inherit; }
+.social-link svg { width: 18px; height: 18px; }
+.topbar__social .social-link { color: rgba(255,255,255,0.85); }
+.topbar__social .social-link:hover { color: #fff; }
+.social-row .social-link svg { width: 24px; height: 24px; }
+.social-row .social-link:hover { opacity: 0.75; }
