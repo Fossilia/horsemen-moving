@@ -1351,3 +1351,9 @@ ul {
 .topbar__social .social-link:hover { color: #fff; }
 .social-row .social-link svg { width: 24px; height: 24px; }
 .social-row .social-link:hover { opacity: 0.75; }
+
+.social-row--menu { justify-content: center; padding-top: 8px; color: #fff; }
+.social-row--menu .social-link svg { width: 26px; height: 26px; }
+.social-row--footer { margin-top: 16px; color: rgba(255,255,255,0.85); }
+.social-row--footer .social-link svg { width: 22px; height: 22px; }
+.social-row--footer .social-link:hover { color: #fff; }
