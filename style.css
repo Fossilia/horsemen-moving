@@ -1357,3 +1357,15 @@ ul {
 .social-row--footer { margin-top: 16px; color: rgba(255,255,255,0.85); }
 .social-row--footer .social-link svg { width: 22px; height: 22px; }
 .social-row--footer .social-link:hover { color: #fff; }
+
+/* TESTIMONIALS */
+.testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; margin-top: 32px; }
+.testimonial { margin: 0; padding: 32px; background: var(--off-white); border: var(--border); border-left: 6px solid var(--green); }
+.testimonial p { font-size: 16px; line-height: 1.7; color: var(--text-body); margin: 0 0 16px; }
+.testimonial cite { display: block; font-style: normal; font-weight: 700; font-size: 14px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--brown); margin-top: 8px; }
+
+.testimonial { display: flex; gap: 24px; align-items: flex-start; }
+.testimonial__avatar { flex: 0 0 72px; width: 72px; height: 72px; background: var(--green); color: rgba(255,255,255,0.9); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+.testimonial__avatar svg { width: 62px; height: 62px; }
+.testimonial__body { flex: 1; min-width: 0; }
+@media (max-width: 480px) { .testimonial { flex-direction: column; gap: 16px; padding: 24px; } }
